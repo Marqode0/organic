@@ -1,0 +1,321 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    padding: 15px;
+}
+
+p{
+    font-family: "Montserrat", sans-serif;
+}
+
+.navbar-brand{
+    letter-spacing: 2px;
+    color: green;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 2rem;
+}
+
+.nav-item a{
+    text-decoration: none;
+    list-style: none;
+    color: black;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-right: 15px;
+    transition: all 0.4s;
+    font-family: "Montserrat", sans-serif;
+}
+
+.nav-item a:hover{
+    color: rgb(20, 219, 20);
+}
+
+.search{
+    height: 45px;
+    outline: none;
+    border: 2px solid rgb(20, 219, 20);
+    background-color: transparent;
+    border-radius: 20px 0px 0px 20px;
+    border-right: none;
+}
+
+.btn1{
+    height: 45px;
+    outline: none;
+    border: none;
+    background-color: rgb(20, 219, 20);
+    color: white;
+    border-radius: 0px 20px 20px 0px;
+    transition: all 0.4s;
+}
+
+.bi-bag-check{
+    font-size: 30px;
+    color: black;
+    cursor: pointer;
+    padding-left: 5px;
+    transition: all 0.4s;
+}
+
+.bi-bag-check:hover{
+    color: rgb(20, 219, 20);
+}
+/* Nav ends here */
+
+/* section starts here */
+.main{
+    background: url(IMG/pine4.avif)no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+}
+
+.main h1{
+    font-size: 5rem;
+    font-family: 'Righteous', cursive;
+    color: white;
+}
+
+.main p:nth-child(1){
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.main p:nth-child(2){
+    font-size: 18px;
+    color: gray;
+}
+
+.mbtn1{
+    width: 25%;
+    height: 50px;
+    outline: none;
+    border: none;
+    color: white;
+    background-color: rgb(20, 219, 20);
+    border-radius: 50px;
+    transition: all 0.4s;
+}
+
+.mbtn1:hover{
+    background-color: rgb(13, 172, 13);
+}
+
+.mbtn2{
+    width: 25%;
+    height: 50px;
+    outline: none;
+    background-color: transparent;
+    color: rgb(20, 219, 20);
+    border: 2px solid rgb(20, 219, 20);
+    border-radius: 50px;
+    transition: all 0.4s;
+}
+
+.mbtn2:hover{
+    background-color: rgb(20, 219, 20);
+    color: white;
+}
+
+.line{
+    height: 6px;
+    width: 30%;
+    background-color: rgb(20, 219, 20);
+    display: inline-block;
+}
+
+.text{
+    color: green;
+}
+/* about starts here */
+.about{
+    background: url(IMG/pine2.avif)no-repeat;
+    background-size: cover;
+    background-position: top;
+    height: 90vh;
+    width: 100%;
+}
+
+.about h1{
+    font-size: 3rem;
+    font-weight: bold;
+    color: rgb(13, 172, 13);
+}
+
+.about p:nth-child(1){
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.about p:nth-child(2){
+    font-size: 18px;
+    color: gray;
+}
+
+/* welcome starts here */
+.welcome{
+    background: rgb(20, 219, 20);
+}
+
+.line2{
+    height: 6px;
+    width: 30%;
+    background-color: white;
+    display: inline-block;
+}
+
+.welcome h1{
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.welcome .card{
+    border: none;
+    border-radius: 0;
+    cursor: pointer;
+}
+
+.welcome i{
+    font-size: 45px;
+    color: rgb(20, 219, 20);
+}
+
+.welcome h2{
+    font-weight: lighter;
+    padding: 10px 0px;
+}
+/* welcome ends here */
+
+.product h1{
+    font-size: 3rem;
+    font-weight: bold;
+    color: rgb(13, 172, 13);
+}
+
+.product p:nth-child(1){
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.product p:nth-child(2){
+    font-size: 18px;
+    color: gray;
+}
+
+.star{
+    text-align: end;
+    color: orange;
+}
+
+.product .card{
+    border: none;
+    border-radius: 0;
+    cursor: pointer;
+}
+
+.product .card-body{
+    border: 1px ridge rgb(175, 172, 172);
+}
+
+.product .card-body:hover{
+    transition: all 0.5s;
+    transform: scale(1.02);
+}
+
+.head1{
+    font-weight: 400;
+    margin: 0;
+}
+
+.per1{
+    color: rgb(168, 162, 162);
+}
+
+.btnc{
+    height: 50px;
+    width: 50%;
+    outline: none;
+    border: none;
+    color: white;
+    background: rgb(20, 219, 20);
+    border-radius: 50px;
+    margin: 0 auto;
+    display: block;
+    transition: all 0.4s;
+}
+
+.btnc:hover{
+    outline: none;
+    border: 1px solid rgb(20, 219, 20);
+    background: transparent;
+    border-radius: 50px;
+    color: black;
+}
+/* contact */
+.contact{
+    background: url(IMG/kv-contact-us.jpg)no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.contact h1{
+    font-size: 3rem;
+    font-weight: bold;
+    /* color: white; */
+}
+
+.line1{
+    width: 10%;
+    height: 4px;
+    background-color: rgb(13, 172, 13);
+    display: inline-block;
+}
+
+/* contact ends here */
+
+/* footer starts here */
+.footer {
+  background: rgb(20, 219, 20);
+  font-family: "Montserrat", sans-serif;
+}
+
+.footer p{
+    color: white;
+}
+
+.footer-title {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.footer a {
+  color: #d3d3d3;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer a:hover {
+  color: white;
+  padding-left: 3px;
+}
+
+.social-icons a {
+  font-size: 22px;
+  margin-right: 15px;
+  color: #d3d3d3;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #76c043;
+}
+
+.footer hr {
+  border-color: #555;
+}
